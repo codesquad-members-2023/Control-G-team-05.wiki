@@ -24,7 +24,7 @@
 SSE는 서버와 클라이언트가 한 번 연결을 맺고 나면, 일정시간 동안 서버에서 클라이언트로 데이터를 전송할 수 있습니다. <br>
 타임아웃 시 브라우저에서 자동으로 서버에 재연결 요청을 보내기 때문에 Long Polling이나 Polling보다 효율적입니다.
 <p>
-![IMG_B48EA9866614-1](https://github.com/codesquad-members-2023/Control-G-team-05/assets/121915790/67cc0699-0252-42fa-bf68-7fc752b60bb8)
+<img src="https://github.com/codesquad-members-2023/Control-G-team-05/assets/121915790/67cc0699-0252-42fa-bf68-7fc752b60bb8" alt="sse" width="400">
 
 <p>
 매칭 실패 시 클라이언트에서는 "매칭 상대방을 찾을 수 없습니다!"라는 메세지를 띄우고 사용자에게 재요청 할 것인지 아니면 나갈 것인지 묻습니다. <br>
