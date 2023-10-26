@@ -7,7 +7,7 @@
 <p>인증되지 않고 관련없는 사람과의 어색한 랜덤 채팅 대신, 인증된 같은 그룹의 사용자들과 채팅을 시작해보세요!
 <p>
 
-## 기술 스택
+## 🛠️ 기술 스택
 ### Infra
 ![AWS EC2](https://img.shields.io/badge/amazonec2-FF9900?style=flat&logo=amazonec2&logoColor=white)
 ![AWS S3](https://img.shields.io/badge/amazons3-569A31?style=flat&logo=amazons3&logoColor=white)
