@@ -3,7 +3,7 @@
 - [진행상황]()
 
 ## DB
-- [ERD]()
+- [ERD](https://github.com/codesquad-members-2023/Control-G-team-05/wiki/ERD)
 - [스키마]()
 
 ## 사용기술 정리
